@@ -1,4 +1,29 @@
 
+/* =========================
+   FONTS
+========================= */
+
+.press-start {
+  font-family: "Press Start 2P", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+/* =========================
+   BODY
+========================= */
+
+body {
+  margin: 0;
+  font-family: "Cinzel", sans-serif;
+  background-color: #495f85;
+  color: #f0f0f0;
+}
+
+/* =========================
+   HOME CONTAINER
+========================= */
+
 .home-card {
   max-width: 1200px;
   margin: 2em auto;
@@ -6,8 +31,9 @@
 }
 
 /* =========================
-   CARDS
+   RESOURCE CARDS
 ========================= */
+
 .resource-card {
   background-color: #7585a1;
   margin: 2em auto;
@@ -16,15 +42,11 @@
   box-shadow: 0 0 12px rgba(255, 255, 255, 0.08);
 }
 
-body {
-  margin: 0;
-  font-family: 'Cinzel';
-  background-color: #495f85;
-  color: #f0f0f0;
-}
+/* =========================
+   BIO SECTION
+========================= */
 
 .bio {
-  font-family: 'Cinzel';
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -44,35 +66,68 @@ body {
 }
 
 .bio-text h4 {
-
   margin-top: 0;
   font-weight: normal;
   color: #ccccff;
 }
 
+/* =========================
+   PROJECT SECTION
+========================= */
+
 .project iframe {
-  flex: 2;
-  min-width: 550px;
-  height: 800px;
+  width: 100%;
+  min-height: 850px;
   border: none;
   background-color: white;
   border-radius: 8px;
 }
+
+/* =========================
+   REFLECTION SECTION
+========================= */
 
 .reflection {
   flex: 1;
   background-color: rgba(255, 255, 255, 0.04);
   padding: 1em;
   border-radius: 8px;
+  font-family: "Montserrat", sans-serif;
 }
 
-.reflection h3 {
+.reflection h2 {
   margin-top: 0;
-  color: #8282b4;
+  color: white;
+  font-family: "Press Start 2p", sans-serif;
+  text-align: center;
 }
+
 
 .reflection p {
-  font-family:'Montserrat';
+  font-family: "Montserrat", sans-serif;
   font-size: 1em;
   color: #dddddd;
+}
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+@media (max-width: 768px) {
+  .home-card {
+    padding: 0.75em;
+  }
+
+  .resource-card {
+    padding: 1em;
+  }
+
+  .bio-pic img {
+    width: 200px;
+    height: 200px;
+  }
+
+  .project iframe {
+    min-height: 600px;
+  }
 }
