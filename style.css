@@ -12,7 +12,11 @@
 /* =========================
    BODY
 ========================= */
-
+a:link {
+  color: white;
+  background-color: transparent;
+  text-decoration: underline;
+}
 
 body {
   margin: 0;
@@ -60,7 +64,7 @@ body {
   width: 250px;
   height: 250px;
   border-radius: 50%;
-  border: 3px solid #19197a;
+  border: 3px solid #6767cd;
   object-fit: cover;
 }
 
